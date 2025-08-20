@@ -60,7 +60,8 @@ class JSONSaver(FileHandler):
             s_to = criteria["salary_to"]
             filtered_data = [
                 v for v in filtered_data
-                if v["salary_from"] >= s_from and v["salary_to"] <= s_to
+                if isinstance(v.get("salary_from"), (int, float))
+                and s_from <= v["salary_from"] <= s_to
             ]
 
         # Преобразование обратно в объекты Vacancy

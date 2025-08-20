@@ -8,8 +8,9 @@ def sort_vacancies(vacancies: List[Vacancy]) -> List[Vacancy]:
 
 
 def get_top_vacancies(vacancies: List[Vacancy], top_n: int) -> List[Vacancy]:
-    """Получение топ N вакансий."""
-    return vacancies[:top_n]
+    """Получение топ N вакансий по зарплате."""
+    sorted_vacancies = sorted(vacancies, reverse=True)
+    return sorted_vacancies[:top_n]
 
 
 def filter_vacancies(vacancies: List[Vacancy], filter_words: List[str]) -> List[Vacancy]:

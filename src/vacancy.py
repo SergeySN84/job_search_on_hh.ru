@@ -3,7 +3,7 @@ from typing import Optional, Any
 
 class Vacancy:
     """Класс для работы с вакансиями"""
-    __slots__ = ('__name','__url', '__salary_from','__salary_to', '__description')
+    __slots__ = ('__name', '__url', '__salary_from', '__salary_to', '__description')
 
     def __init__(self, name: str, url: str, salary_from: Optional[int], salary_to: Optional[int], description: str):
         self.__name = self.__validate_name(name)
